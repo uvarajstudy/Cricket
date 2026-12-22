@@ -1,35 +1,45 @@
 # World Cricket Hub
 
-A responsive global cricket directory covering the International Cricket Council's member nations, national teams, domestic cricket discovery, competitions and links to trusted score/statistics providers.
+A zero-cost static cricket discovery app. No paid API subscription or API key is required.
 
-## Current bundled data
+## Included now
 
-- ICC member directory: 111 entries (12 Full Members and 99 Associate Members), based on the ICC Annual Report 2025–26 and the ICC's 15 July 2026 Mauritius admission announcement.
-- Country membership category and regional grouping.
-- Country cricket-board links where identified; otherwise the ICC members directory is linked.
+- ICC member directory dataset (111 members as stored in `data/icc-members.json`; verify current membership at the ICC source).
+- Country-level national team and club discovery links.
 - Starter directory of international and major domestic competitions.
-- Source links for live scores, player statistics and rankings.
+- Free cricket data archive section linking to Cricsheet's downloadable historical match data.
+- Live score links to ESPNcricinfo, Cricbuzz, ICC and KNCB.
+- Men's and women's cricket coverage through the linked official sources and Cricsheet datasets.
+- Responsive layout, app manifest and basic offline app shell.
 
-Sources:
-- https://www.icc-cricket.com/about/members/about-our-members
-- https://www.icc-cricket.com/media-releases/icc-board-approves-governance-membership-and-member-support-decisions
+## Free historical data
 
-## Important data limitation
+Cricsheet currently lists 23,646 matches with ball-by-ball data, 111 countries, 299 club teams and a people register of 19,066 entries. Its coverage includes international matches and a selection of domestic competitions, including men's and women's events. Data is downloadable in JSON, YAML, CSV and XML formats. Coverage is not universal; 388 matches are withheld according to Cricsheet's match-data page.
 
-This static GitHub Pages app does not currently contain a licensed, complete global database of every club, player, career statistic, fixture, scorecard or ball-by-ball event. Those records cannot be truthfully generated from a country list or scraped indiscriminately from third-party websites.
+- Match coverage: https://cricsheet.org/matches/
+- Downloads: https://cricsheet.org/downloads/
+- Cricsheet project: https://cricsheet.org/
 
-To populate live fixtures, scorecards, player profiles, career statistics and historical results, connect a licensed cricket data provider. Sportmonks currently advertises cricket plans with 20+, 60+ and 100+ competition coverage, with live scores, ball-by-ball, scorecards, squads and player statistics. Confirm the provider's exact competition coverage before subscribing:
-https://www.sportmonks.com/cricket-api/plans-pricing/
+## Live data at zero cost
 
-Other provider options include:
-- Sportradar: https://developer.sportradar.com/cricket/reference/cricket-overview
-- Goalserve: https://www.goalserve.com/en/sport-data-feeds/cricket-api/prices
-- Entity Sport: https://www.entitysport.com/cricket-api/
+This app links to free-to-view public scoreboards rather than scraping or republishing their data. It does not claim to have an embedded, unified live score API. No unrestricted, reliable, zero-cost API covering every country, club, player, competition and live match was identified.
 
-## Secure integration required
+## Limitations
 
-Do not put a paid API key in `index.html`, a public JSON file, or client-side JavaScript. GitHub Pages is public and cannot keep API credentials secret. Use a server-side proxy or scheduled ingestion service, store credentials as server environment secrets, and publish only permitted response data to this repository.
+- Club directories and team/player pages link to official boards or public data sources; they are not yet a unified global database of every club or registered player.
+- Historical ball-by-ball data is limited to Cricsheet's published competitions and coverage dates.
+- Live score links open the provider's scoreboard; scores are not currently streamed into this app.
+- A complete global live feed would require a data provider or permission-based integrations. This project will remain zero-cost unless you explicitly choose otherwise.
+
+## Sources
+
+- ICC members: https://www.icc-cricket.com/about/members/about-our-members
+- Cricsheet: https://cricsheet.org/
+- ESPNcricinfo: https://www.espncricinfo.com/
+- Cricbuzz: https://www.cricbuzz.com/
+- KNCB: https://kncb.nl/
+- Open-source cricket data R package: https://github.com/robjhyndman/cricketdata
 
 ## Run locally
 
-Open `index.html` through a local static web server. The app fetches `data/icc-members.json` for the country directory.
+Serve the repository as a static website. The country directory loads `data/icc-members.json`.
