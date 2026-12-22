@@ -46,9 +46,23 @@
 </main>
 <script>
 const $=id=>document.getElementById(id);
-const countries=[
-["Afghanistan","Asia","https://acb.af/"],["Australia","Oceania","https://www.cricket.com.au/"],["Bangladesh","Asia","https://www.tigercricket.com.bd/"],["England","Europe","https://www.ecb.co.uk/"],["India","Asia","https://www.bcci.tv/"],["Ireland","Europe","https://www.cricketireland.ie/"],["New Zealand","Oceania","https://www.nzc.nz/"],["Pakistan","Asia","https://www.pcb.com.pk/"],["South Africa","Africa","https://www.cricket.co.za/"],["Sri Lanka","Asia","https://srilankacricket.lk/"],["West Indies","Americas","https://www.windiescricket.com/"],["Zimbabwe","Africa","https://www.zimcricket.org/"],["Netherlands","Europe","https://kncb.nl/"],["Scotland","Europe","https://www.cricketscotland.com/"],["Namibia","Africa","https://www.cricketnamibia.com/"],["Nepal","Asia","https://www.cricketnepal.org.np/"],["United Arab Emirates","Asia","https://emiratescricket.com/"],["United States","Americas","https://www.usacricket.org/"],["Canada","Americas","https://cricketcanada.org/"],["Oman","Asia","https://www.omancricket.org/"],["Kenya","Africa","https://kenyacricket.com/"],["Uganda","Africa","https://ugandacricket.com/"],["Jersey","Europe","https://www.jerseycricket.je/"],["Papua New Guinea","Oceania","https://www.cricketpng.org.pg/"]
-];
+let countries=[];
+async function loadICCData(){
+ try {
+  const response=await fetch("./data/icc-members.json?"+Date.now(),{cache:"no-store"});
+  if(!response.ok) throw new Error("HTTP "+response.status);
+  const dataset=await response.json();
+  countries=dataset.members||[];
+  renderCountries();
+  $("teamList").innerHTML=countries.map(x=>card(x.name+" national teams","Men's and women's international teams · "+x.membership,x.boardUrl,"National teams")).join("");
+  $("clubList").innerHTML=countries.map(x=>card(x.name+" club cricket",x.region+" · Find domestic clubs through the national board",x.boardUrl,"Club directory")).join("");
+  $("memberTotal").textContent=dataset.memberCount;
+  $("fullTotal").textContent=dataset.fullMembers;
+  $("associateTotal").textContent=dataset.associateMembers;
+  $("countryStatus").textContent="Official ICC member directory · "+dataset.memberCount+" members · source: ICC Annual Report 2025–26";
+ } catch(error) { $("countryStatus").textContent="ICC member data could not be loaded: "+error.message; }
+}
+
 const comps=[
 ["ICC Men's Cricket World Cup","International","https://www.icc-cricket.com/"],["ICC Women's Cricket World Cup","International","https://www.icc-cricket.com/"],["ICC Men's T20 World Cup","International","https://www.icc-cricket.com/"],["ICC Women's T20 World Cup","International","https://www.icc-cricket.com/"],["Indian Premier League (IPL)","India","https://www.iplt20.com/"],["Big Bash League (BBL)","Australia","https://www.bigbash.com.au/"],["The Hundred","England & Wales","https://www.thehundred.com/"],["County Championship","England & Wales","https://www.ecb.co.uk/"],["Pakistan Super League (PSL)","Pakistan","https://www.psl-t20.com/"],["Bangladesh Premier League (BPL)","Bangladesh","https://www.tigercricket.com.bd/"],["SA20","South Africa","https://www.sa20.co.za/"],["Caribbean Premier League (CPL)","West Indies","https://www.cplt20.com/"],["Super Smash","New Zealand","https://www.nzc.nz/"],["Lanka Premier League (LPL)","Sri Lanka","https://srilankacricket.lk/"],["Major League Cricket (MLC)","United States","https://www.majorleaguecricket.com/"],["KNCB domestic competitions","Netherlands","https://matchcentre.kncb.nl/matches/"]
 ];
@@ -56,13 +70,13 @@ function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&l
 function page(id){document.querySelectorAll(".page").forEach(x=>x.classList.toggle("active",x.id===id));document.querySelectorAll(".nav button").forEach(x=>x.classList.toggle("active",x.dataset.page===id));window.scrollTo({top:0,behavior:"smooth"})}
 document.querySelectorAll("[data-page]").forEach(b=>b.onclick=()=>page(b.dataset.page));document.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>page(b.dataset.go));document.querySelectorAll("[data-url]").forEach(b=>b.onclick=()=>window.open(b.dataset.url,"_blank","noopener"));
 function card(name,sub,url,label){return '<article class="record"><h3>'+esc(name)+'</h3><p>'+esc(sub)+'</p><span class="tag">'+esc(label)+'</span><p style="margin-top:10px"><a href="'+esc(url)+'" target="_blank" rel="noopener">Official source ↗</a></p></article>'}
-function renderCountries(q=""){let a=countries.filter(c=>(c[0]+" "+c[1]).toLowerCase().includes(q.toLowerCase()));$("countryList").innerHTML=a.map(c=>card(c[0],c[1]+" · Country cricket board",c[2],"Country")).join("")}
+function renderCountries(q=""){let a=countries.filter(c=>(c.name+" "+c.region+" "+c.membership).toLowerCase().includes(q.toLowerCase()));$("countryList").innerHTML=a.length?a.map(c=>card(c.name,c.region+" · "+c.membership,c.boardUrl,c.membership)).join(""):'<div class="empty">Loading member data or no countries match your search.</div>'}
 $("countrySearch").oninput=e=>renderCountries(e.target.value);
 $("competitionSearch").oninput=e=>renderCompetitions(e.target.value);
 function renderCompetitions(q=""){let a=comps.filter(c=>(c[0]+" "+c[1]).toLowerCase().includes(q.toLowerCase()));$("competitionList").innerHTML=a.map(c=>card(c[0],c[1],c[2],"Competition")).join("")}
 $("regions").innerHTML=["Asia","Africa","Europe","Oceania","Americas"].map(r=>'<button data-region="'+r+'">'+r+'<small>Browse cricket nations</small></button>').join("");
 document.querySelectorAll("[data-region]").forEach(b=>b.onclick=()=>{page("countries");$("countrySearch").value=b.dataset.region;renderCountries(b.dataset.region)});
-renderCountries();renderCompetitions();
+renderCountries();renderCompetitions();loadICCData();
 $("teamList").innerHTML=countries.map(c=>card(c[0]+" national teams","Men's and women's international cricket",c[2],"National teams")).join("");
 $("clubList").innerHTML=countries.map(c=>card(c[0]+" club cricket","Find domestic clubs through the national board",c[2],"Club directory")).join("");
 $("playerList").innerHTML=[["ICC player profiles","International men's and women's players","https://www.icc-cricket.com/"],["ESPNcricinfo profiles","Career records, batting and bowling statistics","https://www.espncricinfo.com/"],["Cricbuzz player profiles","Player profiles and scorecards","https://www.cricbuzz.com/"]].map(c=>card(c[0],c[1],c[2],"Player reference")).join("");
