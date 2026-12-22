@@ -161,11 +161,42 @@ body{background:#f5f7f5;font-family:Inter,Roboto,"Segoe UI",system-ui,sans-serif
 @media(min-width:651px){.stat{min-height:165px}.tile{min-height:155px}}
 @media(min-width:900px){.tiles{grid-template-columns:repeat(4,minmax(0,1fr))}.stats{grid-template-columns:repeat(4,minmax(0,1fr))}}
 
+
+/* Mobile rendering hardening: override browser width and cached layout edge cases */
+.hero{display:block!important;visibility:visible!important;position:relative;z-index:2}
+.hero .hero-row{display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:space-between!important}
+.hero .brand-lockup{display:flex!important;align-items:center!important}
+.topline{display:none!important}
+.mobile-dock{display:none}
+.stat{min-height:132px}
+@media screen and (max-width:900px){
+ body{padding-bottom:0!important}
+ .hero{padding:14px 14px 16px!important}
+ .hero h1{font-size:clamp(20px,5vw,25px)!important}
+ .hero p{font-size:12px!important}
+ .shell{padding:12px 13px 100px!important}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
+ .stat{min-height:125px!important;padding:14px!important}
+ .stat b{font-size:34px!important}
+ .stat span{font-size:11px!important}
+ .tiles{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
+ .tile{min-height:132px!important;padding:14px!important}
+ .mobile-dock{position:fixed!important;z-index:9999!important;left:0!important;right:0!important;bottom:0!important;display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;padding:7px 5px max(8px,env(safe-area-inset-bottom))!important;background:rgba(255,255,255,.97)!important;backdrop-filter:blur(16px);border-top:1px solid #dce5de!important;box-shadow:0 -5px 18px #122c1d18!important}
+ .mobile-dock button{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:2px!important;border:0!important;background:transparent!important;color:#4f5c54!important;padding:4px 1px!important}
+ .mobile-dock button span{font-size:22px!important;line-height:1.15!important}
+ .mobile-dock button small{font-size:10px!important;font-weight:650!important}
+ .mobile-dock button.dock-active{color:#07513b!important}
+}
+@media screen and (min-width:901px){
+ .hero{display:block!important}
+ .mobile-dock{display:none!important}
+}
+
 </style></head>
 <body>
 <header class="hero"><div class="hero-inner"><div class="eyebrow">THE GLOBAL GAME, CONNECTED</div><div class="hero-row"><div class="brand-lockup"><div class="brand-mark" aria-hidden="true">🏏</div><div><h1>Cricket Repository</h1><p>Global Cricket Dashboard</p></div></div><div class="header-actions"><button class="header-icon" id="headerSearch" aria-label="Search dashboard" title="Search">⌕</button><button class="header-icon notification" id="headerNotice" aria-label="Updates" title="Updates">♧<i></i></button></div></div></div></header>
 <main class="shell">
-<div class="topline"><div class="snapshot">Global cricket directory · source-linked information</div><div class="snapshot">Orange accents · neutral navigation</div></div>
+<div class="topline" style="display:none!important" aria-hidden="true"></div>
 <nav class="nav" aria-label="Main navigation">
 <button class="active" data-page="home">Overview</button><button data-page="countries">Countries</button><button data-page="teams">National teams</button><button data-page="competitions">Competitions</button><button data-page="clubs">Clubs</button><button data-page="players">Players</button><button data-page="matches">Matches</button><button data-page="rankings">Rankings & records</button><button data-page="archive">Free data archive</button><button data-page="sources">Sources</button>
 </nav>
@@ -269,5 +300,10 @@ if(headerSearch)headerSearch.addEventListener("click",()=>{const active=document
 const headerNotice=document.getElementById("headerNotice");
 if(headerNotice)headerNotice.addEventListener("click",()=>{const note=document.querySelector(".notice");if(note){note.scrollIntoView({behavior:"smooth",block:"center"});note.setAttribute("tabindex","-1");note.focus({preventScroll:true});}});
 document.querySelectorAll(".mobile-dock [data-go]").forEach(b=>b.addEventListener("click",()=>{page(b.dataset.go);document.querySelectorAll(".mobile-dock button").forEach(x=>x.classList.toggle("dock-active",x===b));}));
+
+
+/* Ensure first visit starts at the actual dashboard header, not a restored mid-page offset. */
+if("scrollRestoration" in history) history.scrollRestoration="manual";
+window.addEventListener("pageshow",()=>{if(!sessionStorage.getItem("cricket-dashboard-opened")){window.scrollTo(0,0);sessionStorage.setItem("cricket-dashboard-opened","1");}});
 
 </script></body></html>
