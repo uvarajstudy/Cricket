@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#103d30"><meta name="description" content="World Cricket Hub — explore international cricket, countries, teams, players, competitions and match centres.">
+<meta name="theme-color" content="#07513b"><meta name="description" content="Cricket Repository — your global cricket dashboard for countries, national teams, competitions, clubs, players and matches."><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Cricket"><link rel="icon" href="./icons/cricket-app.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="./icons/cricket-app.svg">
 <link rel="manifest" href="./manifest.webmanifest"><title>World Cricket Hub</title>
 <style>
 :root{--forest:#103d30;--forest2:#174c3b;--orange:#f28a22;--paper:#f4f7f3;--ink:#17231e;--muted:#718078;--line:#e1e9e2;--white:#fff;--shadow:0 12px 32px #183d2810}
@@ -192,9 +192,14 @@ body{background:#f5f7f5;font-family:Inter,Roboto,"Segoe UI",system-ui,sans-serif
  .mobile-dock{display:none!important}
 }
 
+
+.install-app{font-size:23px;font-weight:800;border-color:#f1c36d;background:#f1a62b;color:#123b2b}
+.install-app:hover{background:#ffc04d}
+@media(max-width:650px){.header-actions{gap:5px}.header-icon{width:34px;height:34px}.install-app{font-size:21px}}
+
 </style></head>
 <body>
-<header class="hero"><div class="hero-inner"><div class="eyebrow">THE GLOBAL GAME, CONNECTED</div><div class="hero-row"><div class="brand-lockup"><div class="brand-mark" aria-hidden="true">🏏</div><div><h1>Cricket Repository</h1><p>Global Cricket Dashboard</p></div></div><div class="header-actions"><button class="header-icon" id="headerSearch" aria-label="Search dashboard" title="Search">⌕</button><button class="header-icon notification" id="headerNotice" aria-label="Updates" title="Updates">♧<i></i></button></div></div></div></header>
+<header class="hero"><div class="hero-inner"><div class="eyebrow">THE GLOBAL GAME, CONNECTED</div><div class="hero-row"><div class="brand-lockup"><div class="brand-mark" aria-hidden="true">🏏</div><div><h1>Cricket Repository</h1><p>Global Cricket Dashboard</p></div></div><div class="header-actions"><button class="header-icon" id="headerSearch" aria-label="Search dashboard" title="Search">⌕</button><button class="header-icon notification" id="headerNotice" aria-label="Updates" title="Updates">♧<i></i></button><button class="header-icon install-app" id="installApp" aria-label="Install Cricket Repository app" title="Install app">↓</button></div></div></div></header>
 <main class="shell">
 <div class="topline" style="display:none!important" aria-hidden="true"></div>
 <nav class="nav" aria-label="Main navigation">
@@ -305,5 +310,33 @@ document.querySelectorAll(".mobile-dock [data-go]").forEach(b=>b.addEventListene
 /* Ensure first visit starts at the actual dashboard header, not a restored mid-page offset. */
 if("scrollRestoration" in history) history.scrollRestoration="manual";
 window.addEventListener("pageshow",()=>{if(!sessionStorage.getItem("cricket-dashboard-opened")){window.scrollTo(0,0);sessionStorage.setItem("cricket-dashboard-opened","1");}});
+
+
+/* Installable Cricket Repository app (PWA) */
+let cricketInstallPrompt=null;
+const installButton=document.getElementById("installApp");
+window.addEventListener("beforeinstallprompt",event=>{
+ event.preventDefault();
+ cricketInstallPrompt=event;
+ if(installButton){installButton.hidden=false;installButton.title="Install Cricket Repository";}
+});
+window.addEventListener("appinstalled",()=>{
+ cricketInstallPrompt=null;
+ if(installButton){installButton.hidden=true;}
+});
+if(installButton)installButton.addEventListener("click",async()=>{
+ if(cricketInstallPrompt){
+  cricketInstallPrompt.prompt();
+  await cricketInstallPrompt.userChoice;
+  cricketInstallPrompt=null;
+ }else{
+  alert("To install Cricket Repository on Android: open your browser menu (⋮) and choose 'Install app' or 'Add to Home screen'. On iPhone, tap Share and choose 'Add to Home Screen'.");
+ }
+});
+if("serviceWorker" in navigator){
+ window.addEventListener("load",()=>{
+  navigator.serviceWorker.register("./service-worker.js",{scope:"./"}).catch(error=>console.warn("App offline setup unavailable:",error));
+ });
+}
 
 </script></body></html>
