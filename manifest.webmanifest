@@ -1,0 +1,9 @@
+{
+  "name": "World Cricket Hub",
+  "short_name": "World Cricket",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f7f3",
+  "theme_color": "#103d30",
+  "description": "A global gateway to cricket nations, teams, competitions and match centres."
+}
