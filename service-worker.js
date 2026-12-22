@@ -1,4 +1,4 @@
-const CACHE_NAME = "cricket-repository-pwa-v1";
+const CACHE_NAME = "cricket-hub-pwa-v2";
 const APP_SHELL = [
   "./",
   "./index.html",
