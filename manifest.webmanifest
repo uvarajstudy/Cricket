@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "Cricket Repository",
-  "short_name": "Cricket",
+  "name": "Cricket Hub",
+  "short_name": "Cricket Hub",
   "description": "Your global cricket dashboard for countries, national teams, competitions, clubs, players and matches.",
   "start_url": "./",
   "scope": "./",
