@@ -85,9 +85,85 @@ body{font-family:Inter,"SF Pro Display",-apple-system,BlinkMacSystemFont,"Segoe 
 }
 @media(min-width:900px){.stat{min-height:175px}.tile{min-height:170px}}
 
+
+/* Distinct mobile-first Cricket Repository dashboard */
+:root{--forest:#07513b;--forest2:#0b6848;--orange:#f08a24;--paper:#f6f8f6;--ink:#111b17;--muted:#66746c;--line:#dfe7e1;--shadow:0 7px 22px rgba(13,52,36,.075)}
+body{background:#f5f7f5;font-family:Inter,Roboto,"Segoe UI",system-ui,sans-serif}
+.hero{padding:18px 20px 19px;background:linear-gradient(115deg,#043d2d 0%,#07543c 58%,#0a6849 100%);border-bottom:0}
+.hero-inner{max-width:1180px}
+.hero-row{align-items:center}
+.brand-lockup{display:flex;align-items:center;gap:12px}
+.brand-mark{width:53px;height:53px;display:grid;place-items:center;border-radius:17px;background:linear-gradient(145deg,#f3b84d,#e77a1c);font-size:30px;box-shadow:inset 0 1px 0 #ffffff60,0 5px 12px #001c1238}
+.hero h1{font-size:clamp(23px,4vw,35px);margin:0;letter-spacing:-.035em;font-weight:780}
+.hero p{font-size:14px;margin:2px 0 0;color:#d4e8dd}
+.eyebrow{display:none}
+.header-actions{display:flex;gap:10px}
+.header-icon{width:42px;height:42px;border-radius:50%;border:1px solid #ffffff35;background:#ffffff12;color:white;font-size:26px;line-height:1;display:grid;place-items:center}
+.header-icon:hover{background:#ffffff25}
+.notification{position:relative}
+.notification i{position:absolute;width:8px;height:8px;border-radius:50%;background:#ff6b5e;right:7px;top:7px;border:1px solid #07513b}
+.shell{max-width:1180px;padding:14px 16px 70px}
+.topline{display:none}
+.nav{gap:0;padding:7px;margin:0 0 17px;background:#fff;border:1px solid #e3e9e4;border-radius:17px;box-shadow:0 4px 14px #183d2810}
+.nav button{border:0;border-right:1px solid #e6ebe7;border-radius:10px;background:transparent;color:#27372e;padding:11px 15px;font-size:12px}
+.nav button:last-child{border-right:0}
+.nav button.active{background:#e8f2ec;color:#07513b;box-shadow:inset 0 -2px 0 var(--orange)}
+.stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin-bottom:16px}
+.stat{min-height:151px;padding:18px 19px;border-radius:19px;box-shadow:0 7px 18px #122c1d20;justify-content:flex-end;gap:4px}
+.stat:before{content:"";position:absolute;inset:0;opacity:.22;pointer-events:none;background:radial-gradient(ellipse at 90% 15%,#ffffff65,transparent 30%),repeating-linear-gradient(165deg,transparent 0 36px,#ffffff18 37px 39px,transparent 40px 72px)}
+.stat:after{width:110px;height:110px;right:-20px;bottom:-65px;box-shadow:0 0 0 15px #ffffff0b,0 0 0 32px #ffffff08}
+.stat b{position:relative;z-index:1;font-size:clamp(33px,5vw,47px);color:white;line-height:1.04}
+.stat span{position:relative;z-index:1;color:#fff;font-size:13px;letter-spacing:0;font-weight:650}
+.stat-action span i{display:inline-grid;place-items:center;width:25px;height:25px;margin-left:8px;border-radius:50%;background:#fff;color:#164b38;font-size:20px;vertical-align:middle}
+.stat:nth-child(1){background:linear-gradient(135deg,#087d4c,#075437)}
+.stat:nth-child(2){background:linear-gradient(135deg,#07587c,#082e4c)}
+.stat:nth-child(3){background:linear-gradient(135deg,#554184,#29254e)}
+.stat:nth-child(4){background:linear-gradient(135deg,#e58a22,#b64c0b)}
+.tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.tile{min-height:145px;border-radius:17px;padding:16px 17px;background:#fff;border:1px solid #dfe6e0;box-shadow:0 4px 12px #142c1d0d}
+.tile:after{right:13px;top:48%;font-size:26px;color:#77827b}
+.tile .emoji{font-size:29px;margin-bottom:8px}
+.tile strong{font-size:16px;color:#111b17}
+.tile small{font-size:11px;line-height:1.4;margin-top:3px;color:#56645b}
+.panel{margin-top:19px}
+.quick button{background:#fff}
+.mobile-dock{display:none}
+@media(max-width:650px){
+ .hero{padding:15px 15px 17px}
+ .brand-lockup{gap:10px}
+ .brand-mark{width:47px;height:47px;border-radius:15px;font-size:26px}
+ .hero h1{font-size:23px}
+ .hero p{font-size:12px}
+ .header-actions{gap:6px}
+ .header-icon{width:36px;height:36px;font-size:23px}
+ .shell{padding:12px 13px 94px}
+ .nav{margin-bottom:14px;overflow-x:auto;scrollbar-width:none;white-space:nowrap}
+ .nav::-webkit-scrollbar{display:none}
+ .nav button{flex:0 0 auto;padding:10px 12px;font-size:11px}
+ .stats{gap:10px}
+ .stat{min-height:135px;padding:15px 14px;border-radius:16px}
+ .stat b{font-size:35px}
+ .stat span{font-size:11px;line-height:1.3}
+ .stat-action span i{width:21px;height:21px;font-size:17px;margin-left:4px}
+ .tiles{gap:10px}
+ .tile{min-height:133px;padding:14px 13px;border-radius:15px}
+ .tile .emoji{font-size:27px}
+ .tile strong{font-size:14px;line-height:1.25;padding-right:14px}
+ .tile small{font-size:10px;line-height:1.35}
+ .tile:after{font-size:22px;right:8px}
+ .mobile-dock{position:fixed;z-index:20;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(5,1fr);padding:7px 5px max(8px,env(safe-area-inset-bottom));background:#ffffffed;backdrop-filter:blur(16px);border-top:1px solid #dce5de;box-shadow:0 -5px 18px #122c1d0b}
+ .mobile-dock button{border:0;background:transparent;color:#4f5c54;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;padding:4px 1px;min-width:0}
+ .mobile-dock button span{font-size:22px;line-height:1.15}
+ .mobile-dock button small{font-size:10px;font-weight:650}
+ .mobile-dock button.dock-active{color:#07513b}
+ .mobile-dock button.dock-active span{font-weight:800}
+}
+@media(min-width:651px){.stat{min-height:165px}.tile{min-height:155px}}
+@media(min-width:900px){.tiles{grid-template-columns:repeat(4,minmax(0,1fr))}.stats{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
 </style></head>
 <body>
-<header class="hero"><div class="hero-inner"><div class="eyebrow">One world · one game</div><div class="hero-row"><div><h1>World Cricket Hub</h1><p>Your global gateway to international cricket, national teams, domestic competitions, clubs, players and match centres — men's and women's cricket.</p></div><div class="season">GLOBAL CRICKET DIRECTORY</div></div></div></header>
+<header class="hero"><div class="hero-inner"><div class="eyebrow">THE GLOBAL GAME, CONNECTED</div><div class="hero-row"><div class="brand-lockup"><div class="brand-mark" aria-hidden="true">🏏</div><div><h1>Cricket Repository</h1><p>Global Cricket Dashboard</p></div></div><div class="header-actions"><button class="header-icon" id="headerSearch" aria-label="Search dashboard" title="Search">⌕</button><button class="header-icon notification" id="headerNotice" aria-label="Updates" title="Updates">♧<i></i></button></div></div></div></header>
 <main class="shell">
 <div class="topline"><div class="snapshot">Global cricket directory · source-linked information</div><div class="snapshot">Orange accents · neutral navigation</div></div>
 <nav class="nav" aria-label="Main navigation">
@@ -116,7 +192,14 @@ body{font-family:Inter,"SF Pro Display",-apple-system,BlinkMacSystemFont,"Segoe 
 <section id="matches" class="page"><div class="section-head"><div><h2>Match archive</h2><p>Search imported historical match records by team, tournament, venue or date.</p></div></div><input class="search" id="matchSearch" placeholder="Search teams, competition, venue or date"><p class="snapshot" id="matchStatus">Loading historical match archive…</p><div class="cards" id="matchList"></div></section>
 <section id="rankings" class="page"><div class="section-head"><div><h2>Rankings & records</h2><p>Official rankings and statistical reference sources.</p></div></div><div class="cards" id="rankingList"></div></section>
 <section id="archive" class="page"><div class="section-head"><div><h2>Free cricket data archive</h2><p>Historical match data, ball-by-ball records and player/venue registers.</p></div></div><div class="stats"><div class="stat"><b>23,646</b><span>BALL-BY-BALL MATCHES</span></div><div class="stat"><b>111</b><span>COUNTRIES FEATURED</span></div><div class="stat"><b>299</b><span>CLUB TEAMS</span></div><div class="stat"><b>19,066</b><span>PEOPLE REGISTER ENTRIES</span></div></div><div class="cards"><article class="record"><h3>All historical match data</h3><p>Download Cricsheet's complete JSON, YAML, CSV and XML match archive.</p><span class="tag">Free downloads</span><p style="margin-top:10px"><a href="https://cricsheet.org/downloads/" target="_blank" rel="noopener">Open match downloads ↗</a></p></article><article class="record"><h3>International cricket</h3><p>Tests, ODIs, T20 internationals, men's and women's match data.</p><span class="tag">Ball by ball</span><p style="margin-top:10px"><a href="https://cricsheet.org/matches/" target="_blank" rel="noopener">Browse match coverage ↗</a></p></article><article class="record"><h3>Domestic competitions</h3><p>IPL, WPL, BBL, WBBL, County Championship, The Hundred, PSL, CPL, SA20 and more where available.</p><span class="tag">Competition datasets</span><p style="margin-top:10px"><a href="https://cricsheet.org/downloads/" target="_blank" rel="noopener">Browse competitions ↗</a></p></article><article class="record"><h3>People register</h3><p>Cross-site player identifiers and name variations to help match player identities.</p><span class="tag">19,066 people</span><p style="margin-top:10px"><a href="https://cricsheet.org/" target="_blank" rel="noopener">Open Cricsheet ↗</a></p></article><article class="record"><h3>Venue register</h3><p>Venue identifiers and name variations for supported grounds.</p><span class="tag">598 venues</span><p style="margin-top:10px"><a href="https://cricsheet.org/" target="_blank" rel="noopener">Open Cricsheet ↗</a></p></article><article class="record"><h3>Free data analysis tools</h3><p>Open-source R package to retrieve Cricsheet ball-by-ball, match and player datasets.</p><span class="tag">Open source</span><p style="margin-top:10px"><a href="https://github.com/robjhyndman/cricketdata" target="_blank" rel="noopener">cricketdata on GitHub ↗</a></p></article></div><div class="notice">Historical coverage is extensive but not universal. Cricsheet's current archive includes 23,646 matches and notes 388 withheld matches. It does not provide a complete live worldwide feed or every domestic/club competition. Some player and venue registers are cross-site identifiers, not full biographies.</div><div class="panel"><h3>Live scoreboards — free to view</h3><div class="quick"><button data-url="https://www.espncricinfo.com/live-cricket-score">ESPNcricinfo live scores<small>Live scores and scorecards</small></button><button data-url="https://www.cricbuzz.com/cricket-match/live-scores">Cricbuzz live scores<small>Live commentary and results</small></button><button data-url="https://www.icc-cricket.com/matches">ICC match centre<small>International fixtures</small></button><button data-url="https://matchcentre.kncb.nl/matches/">KNCB match centre<small>Netherlands domestic cricket</small></button></div></div></section>\n<section id="sources" class="page"><div class="section-head"><div><h2>Data sources & coverage</h2><p>Source links and transparent data limitations.</p></div></div><div class="detail"><h3>Building a reliable global cricket index</h3><p>World Cricket Hub is designed to bring together international and domestic cricket information. Official boards and competition providers remain the source of truth.</p><div class="notice">Live scores, complete club rosters, player career records and historical domestic results are not yet unified inside this app. They will be added only when reliable feeds or permitted integrations are available.</div><p><a href="https://www.icc-cricket.com/" target="_blank" rel="noopener">International Cricket Council</a></p><p><a href="https://www.espncricinfo.com/" target="_blank" rel="noopener">ESPNcricinfo</a></p><p><a href="https://www.cricbuzz.com/" target="_blank" rel="noopener">Cricbuzz</a></p><p><a href="https://www.cricclubs.com/" target="_blank" rel="noopener">CricClubs</a></p><p><a href="https://www.worldcricket.com/" target="_blank" rel="noopener">World Cricket reference</a></p></div></section>
-<div class="footer">World Cricket Hub · Independent global cricket directory · Verify fixtures and results with official providers.</div>
+<div class="footer">Cricket Repository · Global cricket, one place · Verify fixtures and results with official providers.</div>
+<nav class="mobile-dock" aria-label="Quick navigation">
+<button class="dock-active" data-go="home"><span>⌂</span><small>Home</small></button>
+<button data-go="matches"><span>◉</span><small>Live</small></button>
+<button data-go="rankings"><span>▥</span><small>Stats</small></button>
+<button data-go="clubs"><span>☆</span><small>Favourites</small></button>
+<button data-go="sources"><span>⚙</span><small>Settings</small></button>
+</nav>
 </main>
 <script>
 const $=id=>document.getElementById(id);
@@ -180,4 +263,11 @@ $("clubList").innerHTML='<div class="empty">Loading country club directories…<
 $("playerList").innerHTML='<div class="empty">Loading player archive…</div>';
 $("matchList").innerHTML='<div class="empty">Loading historical match archive…</div>';
 $("rankingList").innerHTML=[["ICC team rankings","Official men's and women's team rankings","https://www.icc-cricket.com/rankings"],["ESPNcricinfo records","International and domestic statistical records","https://www.espncricinfo.com/records"],["Cricbuzz statistics","Player and team statistics","https://www.cricbuzz.com/cricket-stats"]].map(c=>card(c[0],c[1],c[2],"Statistics")).join("");
+
+const headerSearch=document.getElementById("headerSearch");
+if(headerSearch)headerSearch.addEventListener("click",()=>{const active=document.querySelector(".page.active");const field=active&&active.querySelector("input.search");if(field){field.focus();field.scrollIntoView({behavior:"smooth",block:"center"});}else{page("countries");setTimeout(()=>document.getElementById("countrySearch")?.focus(),80);}});
+const headerNotice=document.getElementById("headerNotice");
+if(headerNotice)headerNotice.addEventListener("click",()=>{const note=document.querySelector(".notice");if(note){note.scrollIntoView({behavior:"smooth",block:"center"});note.setAttribute("tabindex","-1");note.focus({preventScroll:true});}});
+document.querySelectorAll(".mobile-dock [data-go]").forEach(b=>b.addEventListener("click",()=>{page(b.dataset.go);document.querySelectorAll(".mobile-dock button").forEach(x=>x.classList.toggle("dock-active",x===b));}));
+
 </script></body></html>
