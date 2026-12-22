@@ -1,0 +1,675 @@
+{
+  "source": "ICC Annual Report 2025–26 member list, updated with Mauritius admission announced 15 July 2026",
+  "sourceUrl": "https://www.icc-cricket.com/about/members/about-our-members",
+  "memberCount": 111,
+  "fullMembers": 12,
+  "associateMembers": 99,
+  "members": [
+    {
+      "name": "Afghanistan",
+      "membership": "Full Member",
+      "region": "Asia",
+      "boardUrl": "https://acb.af/"
+    },
+    {
+      "name": "Australia",
+      "membership": "Full Member",
+      "region": "Oceania",
+      "boardUrl": "https://www.cricket.com.au/"
+    },
+    {
+      "name": "Bangladesh",
+      "membership": "Full Member",
+      "region": "Asia",
+      "boardUrl": "https://www.tigercricket.com.bd/"
+    },
+    {
+      "name": "England & Wales",
+      "membership": "Full Member",
+      "region": "Europe",
+      "boardUrl": "https://www.ecb.co.uk/"
+    },
+    {
+      "name": "India",
+      "membership": "Full Member",
+      "region": "Asia",
+      "boardUrl": "https://www.bcci.tv/"
+    },
+    {
+      "name": "Ireland",
+      "membership": "Full Member",
+      "region": "Europe",
+      "boardUrl": "https://www.cricketireland.ie/"
+    },
+    {
+      "name": "New Zealand",
+      "membership": "Full Member",
+      "region": "Oceania",
+      "boardUrl": "https://www.nzc.nz/"
+    },
+    {
+      "name": "Pakistan",
+      "membership": "Full Member",
+      "region": "Asia",
+      "boardUrl": "https://www.pcb.com.pk/"
+    },
+    {
+      "name": "South Africa",
+      "membership": "Full Member",
+      "region": "Africa",
+      "boardUrl": "https://www.cricket.co.za/"
+    },
+    {
+      "name": "Sri Lanka",
+      "membership": "Full Member",
+      "region": "Asia",
+      "boardUrl": "https://srilankacricket.lk/"
+    },
+    {
+      "name": "West Indies",
+      "membership": "Full Member",
+      "region": "Region not verified",
+      "boardUrl": "https://www.windiescricket.com/"
+    },
+    {
+      "name": "Zimbabwe",
+      "membership": "Full Member",
+      "region": "Africa",
+      "boardUrl": "https://www.zimcricket.org/"
+    },
+    {
+      "name": "Argentina",
+      "membership": "Associate Member",
+      "region": "Americas",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Austria",
+      "membership": "Associate Member",
+      "region": "Europe",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Bahamas",
+      "membership": "Associate Member",
+      "region": "Americas",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Bahrain",
+      "membership": "Associate Member",
+      "region": "Asia",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Belize",
+      "membership": "Associate Member",
+      "region": "Americas",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Bermuda",
+      "membership": "Associate Member",
+      "region": "Americas",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Bhutan",
+      "membership": "Associate Member",
+      "region": "Asia",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Botswana",
+      "membership": "Associate Member",
+      "region": "Africa",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Brazil",
+      "membership": "Associate Member",
+      "region": "Americas",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Bulgaria",
+      "membership": "Associate Member",
+      "region": "Europe",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Cambodia",
+      "membership": "Associate Member",
+      "region": "Asia",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Cameroon",
+      "membership": "Associate Member",
+      "region": "Africa",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Canada",
+      "membership": "Associate Member",
+      "region": "Americas",
+      "boardUrl": "https://cricketcanada.org/"
+    },
+    {
+      "name": "Cayman Islands",
+      "membership": "Associate Member",
+      "region": "Americas",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Chile",
+      "membership": "Associate Member",
+      "region": "Americas",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "China",
+      "membership": "Associate Member",
+      "region": "Asia",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Cook Islands",
+      "membership": "Associate Member",
+      "region": "Oceania",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Costa Rica",
+      "membership": "Associate Member",
+      "region": "Americas",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Côte d’Ivoire",
+      "membership": "Associate Member",
+      "region": "Africa",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Croatia",
+      "membership": "Associate Member",
+      "region": "Europe",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Cyprus",
+      "membership": "Associate Member",
+      "region": "Europe",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Czechia",
+      "membership": "Associate Member",
+      "region": "Europe",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Denmark",
+      "membership": "Associate Member",
+      "region": "Europe",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Estonia",
+      "membership": "Associate Member",
+      "region": "Europe",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Eswatini",
+      "membership": "Associate Member",
+      "region": "Africa",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Falkland Islands",
+      "membership": "Associate Member",
+      "region": "Americas",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Fiji",
+      "membership": "Associate Member",
+      "region": "Oceania",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Finland",
+      "membership": "Associate Member",
+      "region": "Europe",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "France",
+      "membership": "Associate Member",
+      "region": "Europe",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Gambia",
+      "membership": "Associate Member",
+      "region": "Africa",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Germany",
+      "membership": "Associate Member",
+      "region": "Europe",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Ghana",
+      "membership": "Associate Member",
+      "region": "Africa",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Gibraltar",
+      "membership": "Associate Member",
+      "region": "Europe",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Greece",
+      "membership": "Associate Member",
+      "region": "Europe",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Guernsey",
+      "membership": "Associate Member",
+      "region": "Europe",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Hong Kong, China",
+      "membership": "Associate Member",
+      "region": "Asia",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Hungary",
+      "membership": "Associate Member",
+      "region": "Europe",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Indonesia",
+      "membership": "Associate Member",
+      "region": "Asia",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Iran",
+      "membership": "Associate Member",
+      "region": "Asia",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Isle of Man",
+      "membership": "Associate Member",
+      "region": "Europe",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Israel",
+      "membership": "Associate Member",
+      "region": "Europe",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Italy",
+      "membership": "Associate Member",
+      "region": "Europe",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Japan",
+      "membership": "Associate Member",
+      "region": "Asia",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Jersey",
+      "membership": "Associate Member",
+      "region": "Europe",
+      "boardUrl": "https://www.jerseycricket.je/"
+    },
+    {
+      "name": "Kenya",
+      "membership": "Associate Member",
+      "region": "Africa",
+      "boardUrl": "https://kenyacricket.com/"
+    },
+    {
+      "name": "Kuwait",
+      "membership": "Associate Member",
+      "region": "Asia",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Lesotho",
+      "membership": "Associate Member",
+      "region": "Africa",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Luxembourg",
+      "membership": "Associate Member",
+      "region": "Europe",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Malawi",
+      "membership": "Associate Member",
+      "region": "Africa",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Malaysia",
+      "membership": "Associate Member",
+      "region": "Asia",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Maldives",
+      "membership": "Associate Member",
+      "region": "Asia",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Mali",
+      "membership": "Associate Member",
+      "region": "Africa",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Malta",
+      "membership": "Associate Member",
+      "region": "Europe",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Mauritius",
+      "membership": "Associate Member",
+      "region": "Africa",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Mexico",
+      "membership": "Associate Member",
+      "region": "Americas",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Mongolia",
+      "membership": "Associate Member",
+      "region": "Asia",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Mozambique",
+      "membership": "Associate Member",
+      "region": "Africa",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Myanmar",
+      "membership": "Associate Member",
+      "region": "Asia",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Namibia",
+      "membership": "Associate Member",
+      "region": "Africa",
+      "boardUrl": "https://www.cricketnamibia.com/"
+    },
+    {
+      "name": "Nepal",
+      "membership": "Associate Member",
+      "region": "Asia",
+      "boardUrl": "https://www.cricketnepal.org.np/"
+    },
+    {
+      "name": "Netherlands",
+      "membership": "Associate Member",
+      "region": "Europe",
+      "boardUrl": "https://kncb.nl/"
+    },
+    {
+      "name": "Nigeria",
+      "membership": "Associate Member",
+      "region": "Africa",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Norway",
+      "membership": "Associate Member",
+      "region": "Europe",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Oman",
+      "membership": "Associate Member",
+      "region": "Asia",
+      "boardUrl": "https://www.omancricket.org/"
+    },
+    {
+      "name": "Panama",
+      "membership": "Associate Member",
+      "region": "Americas",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Papua New Guinea",
+      "membership": "Associate Member",
+      "region": "Oceania",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Peru",
+      "membership": "Associate Member",
+      "region": "Americas",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Philippines",
+      "membership": "Associate Member",
+      "region": "Region not verified",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Portugal",
+      "membership": "Associate Member",
+      "region": "Europe",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Qatar",
+      "membership": "Associate Member",
+      "region": "Asia",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Romania",
+      "membership": "Associate Member",
+      "region": "Europe",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Rwanda",
+      "membership": "Associate Member",
+      "region": "Africa",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Saint Helena",
+      "membership": "Associate Member",
+      "region": "Africa",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Samoa",
+      "membership": "Associate Member",
+      "region": "Oceania",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Saudi Arabia",
+      "membership": "Associate Member",
+      "region": "Asia",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Scotland",
+      "membership": "Associate Member",
+      "region": "Europe",
+      "boardUrl": "https://www.cricketscotland.com/"
+    },
+    {
+      "name": "Senegal",
+      "membership": "Associate Member",
+      "region": "Region not verified",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Serbia",
+      "membership": "Associate Member",
+      "region": "Europe",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Seychelles",
+      "membership": "Associate Member",
+      "region": "Africa",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Sierra Leone",
+      "membership": "Associate Member",
+      "region": "Africa",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Singapore",
+      "membership": "Associate Member",
+      "region": "Asia",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Slovenia",
+      "membership": "Associate Member",
+      "region": "Europe",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "South Korea",
+      "membership": "Associate Member",
+      "region": "Asia",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Spain",
+      "membership": "Associate Member",
+      "region": "Europe",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Suriname",
+      "membership": "Associate Member",
+      "region": "Americas",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Sweden",
+      "membership": "Associate Member",
+      "region": "Europe",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Switzerland",
+      "membership": "Associate Member",
+      "region": "Europe",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Tajikistan",
+      "membership": "Associate Member",
+      "region": "Asia",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Tanzania",
+      "membership": "Associate Member",
+      "region": "Africa",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Thailand",
+      "membership": "Associate Member",
+      "region": "Asia",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Timor-Leste",
+      "membership": "Associate Member",
+      "region": "Asia",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Türkiye",
+      "membership": "Associate Member",
+      "region": "Asia",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Turks & Caicos Islands",
+      "membership": "Associate Member",
+      "region": "Americas",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Uganda",
+      "membership": "Associate Member",
+      "region": "Africa",
+      "boardUrl": "https://ugandacricket.com/"
+    },
+    {
+      "name": "United Arab Emirates",
+      "membership": "Associate Member",
+      "region": "Asia",
+      "boardUrl": "https://emiratescricket.com/"
+    },
+    {
+      "name": "United States",
+      "membership": "Associate Member",
+      "region": "Americas",
+      "boardUrl": "https://www.usacricket.org/"
+    },
+    {
+      "name": "Uzbekistan",
+      "membership": "Associate Member",
+      "region": "Asia",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Vanuatu",
+      "membership": "Associate Member",
+      "region": "Oceania",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    },
+    {
+      "name": "Zambia",
+      "membership": "Associate Member",
+      "region": "Africa",
+      "boardUrl": "https://www.icc-cricket.com/about/members"
+    }
+  ]
+}
